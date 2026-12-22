@@ -1,6 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "npm install && npx prisma generate && npm run build && node -e \"console.log('ENV CHECK:', {db:!!process.env.DATABASE_URL, direct:!!process.env.DIRECT_URL, jwt:!!process.env.JWT_SECRET, cors:process.env.CORS_ORIGIN})\" && npx prisma migrate deploy",
+  "buildCommand": "npm install && npx prisma generate && npm run build && npx prisma migrate deploy",
+  "outputDirectory": "public",
   "functions": {
     "api/index.js": {
       "includeFiles": "dist/**"
